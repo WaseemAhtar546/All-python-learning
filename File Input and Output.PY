@@ -1,11 +1,6 @@
-#To print specific char from the given file
 
-f = open("PY.learn","r")
-data = f.read(17)
-print(data)
+''''How to write files in python''',
 
-#Print specific lines from the file
-f = open("PY.learn","r")
-lines = f.readlines()
-print(lines[2])  #Prints the third line from the file
+f = open("PY.learn","w")
+f.write("\n I want to learn Ml. Then i will move forward to AI.")
 f.close()
