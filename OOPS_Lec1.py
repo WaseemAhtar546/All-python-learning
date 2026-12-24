@@ -1,39 +1,25 @@
-#Class Attributes
-
-class Students:
-        college_name = "AMC"
-        amounts = 850
-    
-        def __init__(self ,address,roll_no):
-            self.add = address
-            self.ro_no = roll_no
-        
-s1 = Students("peshawar",3450)
-s2 = Students("Dir", 3456)
-        
-print(s1.add,s1.ro_no)    
-print(s2.add , s2.ro_no)
-        
-print(Students.college_name)
-print(Students.amounts)
-
-#practice Question
 class student:
-    marks = [70,80,76]
-    def __init__(self , name , marks):
+    college_name = "AMC"
+    def __init__(self,name,Teacher,address,marks):
         self.name = name
+        self.Teach = Teacher
+        self.add  = address
         self.marks = marks
-        
-    def avg(self):
-        sum = 0
-        for val in self.marks:
-         
-            sum += val
-        print( self.name, "avg score is",sum/3)
-        
-s1 = student("Ali",[70,80,76])
-
-s1.avg()
     
-        
+    def welcome(self):
+        print("weclome to college:",self.Teach)
+    
+
+
+
+    def get_marks(self):
+        print("your are obtain :",self.marks,self.name)
+s1 = student("Ali","Amin","Dir",79)
+
+s1.get_marks()
+s1.welcome()
+
+
+
+
 
